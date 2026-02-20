@@ -1,0 +1,24 @@
+CREATE DATABASE stylestream;
+USE stylestream;
+
+CREATE TABLE products (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    name VARCHAR(100),
+    category VARCHAR(50),
+    price DOUBLE,
+    quantity VARCHAR(255),
+    image_url VARCHAR(255),
+    
+);
+
+INSERT INTO products (name,category, price,quantity, image_url, ) VALUES
+   ( 'T-Shirt',          Clothes,  499,  5,  "mens_shirt.jpg"),
+   ( 'Jeans',            Clothes,  999,  10, "jeans_image.jpg"),
+   ( 'Shoes',            Footwear, 1499, 2,  "shoes_image.webp"),
+   ( 'Frock',            Clothes,  1099, 9,  "frok.webp"),
+   ( 'Kurti',            Clothes,  509,  1,  "kurti.webp"),
+   ( 'Sandal',           Footwear  2099, 4,  "sandle.jfif"),
+   ( 'western',          Clothes,  1000, 12, "western.webp"),
+   ( 'paithani saree',   Clothes,  5000, 1,  "paithani saree.webp"),
+   ( 'party wear saree', Clothes,  7000, 8,   "party wear saree.jfif");
+ 
